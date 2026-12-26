@@ -29,7 +29,97 @@
   <meta content="https://www.abdulkousa.com/images/branding/abdul-kousa-cover.jpg" name="twitter:image"/>
   <meta content="Abdul Kousa, AI &amp; Data Consultant" name="twitter:image:alt"/>
   <meta content="https://www.abdulkousa.com/html/fincopilot.html" property="og:url"/>
-  <link href="../styles/fincopilot.css?v=9" rel="stylesheet"/>
+  <link href="../styles/fincopilot.css?v=14" rel="stylesheet"/>
+  <style>
+   .fc-engineering .briefing-copy {max-width:74ch;margin:2rem 0} .briefing-copy figure {margin:1.6rem auto;max-width:420px}
+   .demo-article .demo-screen img {height:auto;max-width:100%}
+   .demo-article h3 {font-size:1.16rem;line-height:1.4;margin:0 0 .85rem}
+   .demo-article .demo-extra summary {color:#21684b;font-weight:600;cursor:pointer}
+   .demo-article .demo-extra + .demo-extra {margin-top:1rem}
+   .demo-article .fc-engineering p,.demo-article .demo-example p {max-width:74ch;line-height:1.7}
+
+   .demo-article .fc-flow {display:block;width:100%;height:auto;max-width:420px;margin:1.25rem auto;font:15px Raleway,Arial,sans-serif}
+   .fc-flow .fc-flow-background {fill:#eff6f2}
+   .fc-flow .fc-flow-card {fill:white;stroke:#bfd7cb}
+   .fc-flow .fc-flow-label {fill:#153e31;font-size:16px;font-weight:700}
+   .fc-flow .fc-flow-detail {fill:#39594e;font-size:14px}
+   .fc-flow .fc-flow-line {fill:none;stroke:#50806d;stroke-width:1.6}
+   .fc-flow .fc-flow-tip {fill:#50806d}
+   .fc-flow .fc-flow-active rect {fill:#18573f;stroke:#18573f}
+   .fc-flow .fc-flow-active text {fill:white}
+   @media(max-width:800px){
+    .demo-article .demo-step {grid-template-columns:minmax(0,1fr);gap:1rem}
+    .demo-article .demo-step>.demo-screen,.demo-article .demo-screen-group {grid-column:1;width:min(100%,340px);justify-self:center}
+   }
+   .demo-article .demo-screen-group {min-width:0;width:100%}
+   .demo-article .demo-extra figure + figure {margin-top:24px}
+   .demo-article .demo-extra p {font-size:.94rem;line-height:1.6;color:var(--muted)}
+  </style>
+ <style>
+.demo-article .fc-tour {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);grid-template-areas:"intro screen" "controls screen" "roles screen";gap:0 clamp(30px,5vw,68px);align-items:start;grid-template-rows:auto auto 1fr}
+.fc-tour [hidden]{display:none!important}
+.fc-intro{grid-area:intro}
+.fc-tour .eyebrow{color:#21684b;font-size:.72rem}
+.fc-tour p:not(.eyebrow){line-height:1.65;color:var(--muted);margin:0 0 1em}
+.fc-controls{grid-area:controls;border-top:1px solid var(--line);margin:6px 0 22px}
+.fc-select{display:grid;grid-template-columns:24px minmax(0,1fr) 22px;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);font:inherit;color:var(--ink);padding:14px 12px;cursor:pointer}
+.fc-select b{display:block;font-size:.96rem}
+.fc-select small{display:block;font-size:.83rem;color:var(--muted);margin-top:3px;line-height:1.45}
+.fc-index{font:500 .76rem monospace;color:#48715e}
+.fc-select:hover{background:#e8eee9}
+.fc-select[aria-pressed=true]{color:#14563e;background:#e1eee6;box-shadow:inset 3px 0 #21684b}
+.fc-select:focus-visible{outline:2px solid #21684b;outline-offset:2px}
+.fc-select span:last-child{font-size:1.2rem;color:#21684b}
+.fc-stage{grid-area:screen;min-width:0;width:100%;align-self:start}
+.fc-stage figure{margin:0 auto 20px;width:min(100%,340px)}
+.fc-stage a:has(img){display:block}
+.fc-stage img{display:block;width:100%;height:auto}
+.fc-roles{grid-area:roles}
+.fc-roles .fc-flow{margin-bottom:0}
+@media(min-width:801px){.fc-tour.ready .fc-stage{position:sticky;top:24px}}
+@media(max-width:800px){
+.demo-article .fc-tour{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "controls" "screen" "roles"}
+.fc-controls{display:grid;grid-template-columns:1fr 1fr;gap:6px;border:0;margin:6px 0 20px}
+.fc-select{display:block;text-align:center;padding:11px 3px;border:1px solid #c9d6ce;border-radius:6px}
+.fc-select small,.fc-select span:last-child,.fc-index{display:none}
+.fc-select b{font-size:.84rem}
+.fc-controls:has(button:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.fc-select{min-width:0;overflow-wrap:anywhere}
+.fc-stage{max-width:340px;justify-self:center}
+}
+</style>
+ <style>
+.news-switch{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+.news-switch button{flex:1;background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:.88rem;border:0;border-radius:7px;min-height:40px;cursor:pointer}
+.news-switch button[aria-pressed=true]{background:#e1eee6;color:#14563e}
+.news-switch button:focus-visible{outline:2px solid #21684b}
+</style><style>
+#step-7 .fc-inside {margin-top:12px;padding-top:12px}
+#step-7 .fc-inside figure {margin:1rem auto;max-width:420px}
+#step-7 .fc-inside summary {padding:6px 0}
+#step-7 .fc-inside p {font-size:.94rem;line-height:1.65}
+</style>
+ <style>
+.fincopilot-reading .demo-article {--screen-width:340px}
+.fincopilot-reading .demo-article > .demo-step {
+ display:grid;grid-template-columns:minmax(0,1fr) var(--screen-width);
+ column-gap:clamp(30px,5vw,68px);
+}
+.fincopilot-reading .demo-step:not(.fc-tour) > .fc-stage {grid-area:1 / 2}
+.fincopilot-reading .demo-step > .fc-stage {
+ width:100%;max-width:var(--screen-width);justify-self:center;padding:0;margin:0;
+}
+.fincopilot-reading .demo-step > .fc-stage .demo-screen,
+.fincopilot-reading .demo-step > .fc-stage .demo-screen > a,
+.fincopilot-reading .demo-step > .fc-stage .demo-screen img {
+ display:block;box-sizing:border-box;width:100%;max-width:100%;padding:0;margin-inline:0;
+}
+.fincopilot-reading .fc-stage .demo-screen[hidden] {display:none!important}
+@media(max-width:800px){
+ .fincopilot-reading .demo-article > .demo-step {grid-template-columns:minmax(0,1fr)}
+ .fincopilot-reading .demo-step:not(.fc-tour) > .fc-stage {grid-area:2 / 1}
+}
+</style>
  </head>
  <body>
   <header class="site-header">
@@ -98,9 +188,7 @@
      <a href="#step-4">
       04 Invest
      </a>
-     <a href="#step-5">
-      05 Signal
-     </a>
+     <a href="#step-5">05 Signal</a>
      <a href="#step-6">
       06 Plan
      </a>
@@ -117,7 +205,7 @@
      Bringing everything into one workflow started as a practical solution to a personal problem. Over time, it became an opportunity to explore data integration, financial modelling and applied AI through a system I use myself.
     </p>
     <p>
-     The walkthrough below follows a monthly review in the working application, using synthetic financial data.
+     The walkthrough follows a demo household in the working app. The household records and market prices are simulated, and the briefing and chat are scripted.
     </p>
     <section aria-labelledby="step-title-1" class="demo-step" id="step-1">
      <div class="demo-step-copy">
@@ -131,15 +219,15 @@
        The Overview tab brings financial progress, portfolio value and cash balance together. I designed it as a starting point before looking at individual transactions or holdings.
       </p>
       <p>
-       The trend adds context to those figures: how progress has developed over time and how it compares with the target. It helps me see whether a single month fits the wider pattern before deciding where to look closer.
+       Surplus over time shows which salary cycles met the savings target. A red bar marks a month I can open in Review to see what drove the shortfall.
       </p>
      </div>
-     <figure class="demo-screen">
-      <img alt="Overview showing total profit and loss history and the monthly surplus chart" decoding="async" fetchpriority="high" height="2318" src="../images/fincopilot/overview.webp" width="860"/>
+     <div class="fc-stage"><figure class="demo-screen">
+      <a title="Open full-size screenshot" href="../images/fincopilot/overview.webp"><img alt="Overview with the portfolio card collapsed and monthly surplus bars in green above target and red below target" decoding="async" fetchpriority="high" src="../images/fincopilot/overview.webp" width="860" height="1948"/></a>
       <figcaption>
-       One starting point for the wider financial picture.
+       The headline figures and the monthly savings target in one view.
       </figcaption>
-     </figure>
+     </figure></div>
     </section>
     <section aria-labelledby="step-title-2" class="demo-step" id="step-2">
      <div class="demo-step-copy">
@@ -153,15 +241,15 @@
        The Review tab compares a completed salary cycle with the configured plan, with categories and transactions underneath.
       </p>
       <p>
-       The review flags six restaurant purchases against a typical one per cycle. Following that change into its transactions shows how a monthly total becomes something I can investigate.
+       Habits Watch compares spending with previous cycles. This month it flags six restaurant purchases against a typical one, along with higher grocery and pharmacy spending. I can open each finding to see the transactions behind it.
       </p>
      </div>
-     <figure class="demo-screen">
-      <img alt="Salary-cycle review with Habits Watch flagging six restaurant purchases" decoding="async" height="1552" loading="lazy" src="../images/fincopilot/review.webp" width="860"/>
+     <div class="fc-stage"><figure class="demo-screen">
+      <a title="Open full-size screenshot" href="../images/fincopilot/review.webp"><img alt="Salary-cycle review with Habits Watch flagging restaurant, grocery and health spending" decoding="async" loading="lazy" src="../images/fincopilot/review.webp" width="860" height="1942"/></a>
       <figcaption>
-       From a monthly total to a change worth investigating.
+       Two spending spikes and a rise in restaurant visits.
       </figcaption>
-     </figure>
+     </figure></div>
     </section>
     <section aria-labelledby="step-title-3" class="demo-step" id="step-3">
      <div class="demo-step-copy">
@@ -175,18 +263,18 @@
        The Forecast tab uses configured income, expense schedules and planned allocations to show what a coming month might leave available.
       </p>
       <p>
-       A scheduled annual expense sits alongside the regular commitments. It gives the forecast a concrete assumption to inspect, rather than treating every month as identical.
+       December brings an annual insurance bill. It’s easy to overlook when I’m thinking about what I usually spend, so I like being able to see how it changes the savings target for that month.
       </p>
      </div>
-     <figure class="demo-screen">
-      <img alt="December forecast showing a scheduled insurance expense and its impact on the savings target" decoding="async" height="1128" loading="lazy" src="../images/fincopilot/forecast.webp" width="860"/>
+     <div class="fc-stage"><figure class="demo-screen">
+      <a title="Open full-size screenshot" href="../images/fincopilot/forecast.webp"><img alt="December forecast showing a scheduled insurance expense and its impact on the savings target" decoding="async" loading="lazy" src="../images/fincopilot/forecast.webp" width="860" height="1128"/></a>
       <figcaption>
        The month ahead, with its assumptions visible.
       </figcaption>
-     </figure>
+     </figure></div>
     </section>
-    <section aria-labelledby="step-title-4" class="demo-step" id="step-4">
-     <div class="demo-step-copy">
+    <section aria-labelledby="step-title-4" class="demo-step fc-tour" id="step-4">
+     <div class="fc-intro">
       <p class="eyebrow">
        A month with FinCopilot / 04
       </p>
@@ -194,59 +282,87 @@
        How do my investments fit?
       </h2>
       <p>
-       The Invest tab connects holdings, cost basis, returns and a performance benchmark with the wider financial workflow. The portfolio pairs an IWDA.AS (iShares Core MSCI World) core holding with a HEAL.AS (iShares Healthcare Innovation) tactical position.
+       The Portfolio view brings the overall trend, individual holdings and target weights together. The example pairs IWDA.AS (iShares Core MSCI World) as the core holding with HEAL.AS (iShares Healthcare Innovation) as the tactical position.
       </p>
       <p>
-       Portfolio targets also feed the suggested purchases in the <a href="#step-6">Plan tab, covered below</a>, connecting available funds with the allocation rules.
+       I can check how far the current weights are from my targets. Those same targets feed the suggested purchases in the <a href="#step-6">Plan tab</a>.
       </p>
      </div>
-     <figure class="demo-screen">
-      <img alt="Six-month portfolio trend and the core IWDA.AS and tactical HEAL.AS holdings" decoding="async" height="2168" loading="lazy" src="../images/fincopilot/invest.webp" width="860"/>
+<div class="fc-controls" hidden role="group" aria-labelledby="step-title-4"><button type="button" class="fc-select" aria-controls="view-4-0" aria-pressed="false"><span class="fc-index">01</span><span><b>Portfolio</b><small>See how the holdings compare with their target weights.</small></span><span aria-hidden="true">→</span></button>
+<button type="button" class="fc-select" aria-controls="view-4-1" aria-pressed="false"><span class="fc-index">02</span><span><b>Market</b><small>Check equities, bond yields, currencies and volatility.</small></span><span aria-hidden="true">→</span></button>
+<button type="button" class="fc-select" aria-controls="view-4-2" aria-pressed="false"><span class="fc-index">03</span><span><b>Performance</b><small>Compare returns with benchmarks over the same holding periods.</small></span><span aria-hidden="true">→</span></button>
+</div>
+<div class="fc-stage" aria-live="polite"><figure id="view-4-0" class="demo-screen">
+      <a title="Open full-size screenshot" href="../images/fincopilot/invest.webp"><img alt="Invest Portfolio view with a three-month value chart mostly above the entry line, a positive daily move, and core and tactical weights" decoding="async" loading="lazy" src="../images/fincopilot/invest.webp" width="860" height="2702"/></a>
       <figcaption>
-       Core and tactical holdings in the context of the wider plan.
+       Three months of portfolio value, with the latest day’s move and the target weights.
       </figcaption>
      </figure>
-    </section>
-    <section aria-labelledby="step-title-5" class="demo-step" id="step-5">
-     <div class="demo-step-copy">
-      <p class="eyebrow">
-       A month with FinCopilot / 05
-      </p>
-      <h2 id="step-title-5">
-       What am I watching?
-      </h2>
-      <p>
-       The Signal view in Invest brings market conditions, price history and configured entry signals together.
-      </p>
-      <p>
-       For the selected investment, I can see the drawdown and which entry conditions have been met.
-      </p>
-      <p>
-       The app also includes gradual purchase limits and entry and exit alerts. These are tools for review; trades remain manual.
-      </p>
+<figure id="view-4-1" class="demo-screen">
+          <a title="Open full-size screenshot" href="../images/fincopilot/market.webp"><img alt="Market snapshot showing equity, volatility, yield, currency, gold and oil indicators" decoding="async" loading="lazy" src="../images/fincopilot/market.webp" width="860" height="772"/></a>
+          <figcaption>Market conditions at a glance.</figcaption>
+         </figure>
+<figure id="view-4-2" class="demo-screen">
+          <a title="Open full-size screenshot" href="../images/fincopilot/performance.webp"><img alt="Performance view comparing the portfolio with market benchmarks and showing Core and Tactical returns" decoding="async" loading="lazy" src="../images/fincopilot/performance.webp" width="860" height="2038"/></a>
+          <figcaption>Portfolio results against benchmarks and by strategy.</figcaption>
+         </figure>
+</div>
+<div class="fc-roles"><p data-view="2">I compare the same amounts invested on the same dates, then look at how Core and Tactical contributed to the result.</p></div>
+</section>
+    <section class="demo-step fc-tour" id="step-5" aria-labelledby="step-title-5">
+     <div class="fc-intro">
+      <p class="eyebrow">A month with FinCopilot / 05</p>
+      <h2 id="step-title-5">When is a drop worth a closer look?</h2>
+      <p>A 5% fall might be unusual for one fund and routine for another. In automatic mode, FinCopilot uses volatility to set the size of the drop I want to watch for.</p>
+      <p>Here, the fund has fallen from its 52-week high, but the drop is still too small to trigger an alert. Even after it crosses the threshold, I look for confirmation from a moving average or market volatility. I decide whether to trade.</p>
      </div>
-     <div class="demo-screen-group">
-      <figure class="demo-screen">
-       <img alt="Signal view showing a selected ticker, drawdown and entry confirmations" decoding="async" height="1174" loading="lazy" src="../images/fincopilot/signal.webp" width="860"/>
-       <figcaption>
-        The drawdown and entry conditions for the selected investment.
-       </figcaption>
-      </figure>
-      <details class="demo-extra">
-       <summary>
-        See the entry rule settings
-       </summary>
-       <figure class="demo-screen">
-        <img alt="Entry rule form with ticker, drawdown, moving-average and VIX controls" decoding="async" height="1222" loading="lazy" src="../images/fincopilot/automation.webp" width="860"/>
-        <figcaption>
-         The entry rule form lets me choose which conditions to watch for a ticker.
-        </figcaption>
-       </figure>
-      </details>
-     </div>
-    </section>
-    <section aria-labelledby="step-title-6" class="demo-step" id="step-6">
-     <div class="demo-step-copy">
+<div class="fc-controls" hidden role="group" aria-labelledby="step-title-5"><button type="button" class="fc-select" aria-controls="view-5-0" aria-pressed="false"><span class="fc-index">01</span><span><b>Current signal</b><small>Check the drawdown and which conditions are met.</small></span><span aria-hidden="true">→</span></button>
+<button type="button" class="fc-select" aria-controls="view-5-1" aria-pressed="false"><span class="fc-index">02</span><span><b>How it works</b><small>Follow the checks that lead to an alert.</small></span><span aria-hidden="true">→</span></button>
+<button type="button" class="fc-select" aria-controls="view-5-2" aria-pressed="false"><span class="fc-index">03</span><span><b>Entry settings</b><small>Choose the threshold and confirmations for a fund.</small></span><span aria-hidden="true">→</span></button>
+</div>
+<div class="fc-stage" aria-live="polite"><figure id="view-5-0" class="demo-screen">
+         <a title="Open full-size screenshot" href="../images/fincopilot/signal.webp"><img alt="Invest Signal view showing the selected ticker’s drawdown checks and a No entry signal status" decoding="async" loading="lazy" src="../images/fincopilot/signal.webp" width="860" height="1274"/></a>
+         <figcaption>
+          The drawdown is smaller than the required drop, so the view shows “No entry signal.”
+         </figcaption>
+        </figure>
+<figure id="view-5-1" class="demo-screen"><svg class="fc-flow" xmlns="http://www.w3.org/2000/svg" width="420" height="372" viewBox="0 0 420 372" role="img" aria-labelledby="signal-flow-title">
+          <title id="signal-flow-title">Fund volatility sets the drawdown threshold. If the required drop and a confirmation condition are both met, an enabled alert can fire.</title>
+          <defs>
+           <marker id="signal-flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path class="fc-flow-tip" d="M0 0L6 3L0 6Z"/></marker>
+          </defs>
+          <rect class="fc-flow-background" width="420" height="372" rx="16"/>
+          <g text-anchor="middle">
+           <rect class="fc-flow-card" x="24" y="16" width="372" height="64" rx="11"/>
+           <text class="fc-flow-label" x="210" y="43">Compare volatility</text>
+           <text class="fc-flow-detail" x="210" y="64">Fund versus core benchmark</text>
+           <path class="fc-flow-line" d="M210 80v24" marker-end="url(#signal-flow-arrow)"/>
+           <rect class="fc-flow-card" x="24" y="108" width="372" height="64" rx="11"/>
+           <text class="fc-flow-label" x="210" y="135">Set the required drop</text>
+           <text class="fc-flow-detail" x="210" y="156">Adjust for the fund’s recent volatility</text>
+           <path class="fc-flow-line" d="M210 172v24" marker-end="url(#signal-flow-arrow)"/>
+           <rect class="fc-flow-card" x="24" y="200" width="372" height="64" rx="11"/>
+           <text class="fc-flow-label" x="210" y="227">Check for confirmation</text>
+           <text class="fc-flow-detail" x="210" y="248">Moving averages or market volatility</text>
+           <path class="fc-flow-line" d="M210 264v24" marker-end="url(#signal-flow-arrow)"/>
+           <g class="fc-flow-active">
+            <rect class="fc-flow-card" x="24" y="292" width="372" height="64" rx="11"/>
+            <text class="fc-flow-label" x="210" y="319">Send an alert if enabled</text>
+            <text class="fc-flow-detail" x="210" y="340">Review the signal before placing a trade</text>
+           </g>
+          </g>
+         </svg><figcaption>The automatic rule checks the size of the drop and looks for confirmation.</figcaption></figure>
+<figure id="view-5-2" class="demo-screen">
+          <a title="Open full-size screenshot" href="../images/fincopilot/automation.webp"><img alt="Entry rule form with ticker, drawdown, moving-average and VIX controls" decoding="async" loading="lazy" src="../images/fincopilot/automation.webp" width="860" height="1222"/></a>
+          <figcaption>
+           The entry rule form lets me choose which conditions to watch for a ticker.
+          </figcaption>
+         </figure>
+</div>
+<div class="fc-roles"></div>
+</section>
+    <section aria-labelledby="step-title-6" class="demo-step fc-tour" id="step-6">
+     <div class="fc-intro">
       <p class="eyebrow">
        A month with FinCopilot / 06
       </p>
@@ -260,78 +376,146 @@
        The priorities, allocation amounts and cash-buffer target are configurable. Planned amounts sit beside recorded progress, so I can see what has been covered and what still needs attention before making transfers or placing trades.
       </p>
      </div>
-     <figure class="demo-screen">
-      <img alt="Allocation plan showing an editable budget, recorded progress and suggested purchases" decoding="async" height="1578" loading="lazy" src="../images/fincopilot/plan.webp" width="860"/>
+<div class="fc-controls" hidden role="group" aria-labelledby="step-title-6"><button type="button" class="fc-select" aria-controls="view-6-0" aria-pressed="false"><span class="fc-index">01</span><span><b>Monthly plan</b><small>Compare planned allocations with the amounts already set aside.</small></span><span aria-hidden="true">→</span></button>
+<button type="button" class="fc-select" aria-controls="view-6-1" aria-pressed="false"><span class="fc-index">02</span><span><b>Long-term scenarios</b><small>Explore three after-tax projections for ASK and Depot.</small></span><span aria-hidden="true">→</span></button>
+</div>
+<div class="fc-stage" aria-live="polite"><figure id="view-6-0" class="demo-screen">
+      <a title="Open full-size screenshot" href="../images/fincopilot/plan.webp"><img alt="Allocation plan showing an editable budget, recorded progress and suggested purchases" decoding="async" loading="lazy" src="../images/fincopilot/plan.webp" width="860" height="1578"/></a>
       <figcaption>
        A calculated plan, with priorities and progress side by side.
       </figcaption>
      </figure>
-    </section>
-    <section aria-labelledby="step-title-7" class="demo-step" id="step-7">
-     <div class="demo-step-copy">
-      <p class="eyebrow">
-       A month with FinCopilot / 07
-      </p>
-      <h2 id="step-title-7">
-       Talk it through
-      </h2>
-      <p>
-       The FinCopilot tab brings together a daily briefing and chat. The briefing draws on financial summaries, holdings and saved news to highlight what may deserve attention.
-      </p>
-      <p>
-       I can chat with FinCopilot about the cash buffer, portfolio balance or next surplus, then ask follow-up questions to explore the explanation. It gives me another way to understand the figures and decide what to look at more closely.
-      </p>
-     </div>
-     <div class="demo-screen-group">
-      <figure class="demo-screen">
-       <img alt="Daily briefing covering the insurance bill, savings target and cash buffer" decoding="async" height="1782" loading="lazy" src="../images/fincopilot/briefing.webp" width="860"/>
-       <figcaption>
-        The daily briefing, with key points to review.
-       </figcaption>
-      </figure>
-      <details class="demo-extra">
-       <summary>
-        See the conversation example
-       </summary>
-       <figure class="demo-screen">
-        <img alt="Scripted chat with the CFO and CRO advisors reviewing the same plan" decoding="async" height="1450" loading="lazy" src="../images/fincopilot/advisor-chat.webp" width="860"/>
-        <figcaption>
-         Two advisors discuss the same plan in an example conversation.
-        </figcaption>
+<figure id="view-6-1" class="demo-screen">
+         <a title="Open full-size screenshot" href="../images/fincopilot/scenarios.webp"><img alt="Plan Scenarios view with adjustable ASK and Depot balances, a 30-year horizon and three after-tax projections" decoding="async" loading="lazy" src="../images/fincopilot/scenarios.webp" width="860" height="2784"/></a>
+         <figcaption>The same starting balances under three annual return assumptions.</figcaption>
+        </figure>
+</div>
+<div class="fc-roles"><p data-view="1">I can change the starting balances, monthly contribution and time horizon. Each projection includes an annual fee and simplified tax assumptions for the Aktiesparekonto (ASK) and regular investment account (Depot).</p></div>
+</section>
+    <section id="step-7" aria-labelledby="step-title-7" class="demo-step fc-tour">
+      <div class="fc-intro">
+       <p class="eyebrow">A month with FinCopilot / 07</p>
+       <h2 id="step-title-7">What could change the plan?</h2>
+       <p>My forecast covers the bills I know about. The daily briefing helps me spot what might change before payday.</p>
+       <p>In this example, the mortgage rate is about to reset and transport fares are rising. Can the household still make its regular IWDA purchase and keep three months of expenses in reserve?</p>
+      </div>
+      <div class="fc-controls" hidden role="group" aria-label="Choose a screen to preview">
+<button type="button" aria-pressed="true" aria-controls="fc-shot-0" class="fc-select"><span class="fc-index">01</span><span><b>Daily briefing</b><small>Which costs could affect the next salary cycle?</small></span><span aria-hidden="true">→</span></button>
+<button type="button" aria-pressed="false" aria-controls="fc-shot-1" class="fc-select"><span class="fc-index">02</span><span><b>World news &amp; Denmark</b><small>Explore global headlines and local changes that could affect the budget.</small></span><span aria-hidden="true">→</span></button>
+
+<button type="button" aria-pressed="false" aria-controls="fc-shot-3" class="fc-select"><span class="fc-index">03</span><span><b>Advisor conversation</b><small>See how the CFO, CRO and CIO approach the same decision.</small></span><span aria-hidden="true">→</span></button>
+      </div>
+      <div class="fc-stage" aria-live="polite"><figure id="fc-shot-0" class="demo-screen">
+      <a href="../images/fincopilot/briefing.webp" title="Open full-size screenshot"><img alt="Key messages linking a Danish mortgage reset and higher fares to the demo household’s savings progress, cash buffer and scheduled investment" decoding="async" loading="lazy" src="../images/fincopilot/briefing.webp" width="860" height="1748"/></a>
+      <figcaption>A scripted briefing shows which costs to check before allocating the next surplus.</figcaption>
+     </figure>
+<div id="fc-shot-1">
+<div class="news-switch" role="group" aria-label="News coverage" hidden>
+<button type="button" aria-controls="world-view" aria-pressed="true">World news</button>
+<button type="button" aria-controls="denmark-view" aria-pressed="false">Denmark</button>
+</div>
+<figure id="world-view" class="demo-screen">
+          <a href="../images/fincopilot/news-glance.webp" title="Open full-size screenshot"><img alt="News at a glance tab with illustrative world headlines on copper, housing and AI infrastructure" decoding="async" loading="lazy" src="../images/fincopilot/news-glance.webp" width="860" height="1522"/></a>
+          <figcaption>World and economic headlines in the News tab.</figcaption>
+         </figure>
+<figure id="denmark-view" class="demo-screen">
+          <a href="../images/fincopilot/denmark.webp" title="Open full-size screenshot"><img alt="Denmark at a Glance tab with illustrative mortgage and January transit fare headlines" decoding="async" loading="lazy" src="../images/fincopilot/denmark.webp" width="860" height="1338"/></a>
+          <figcaption>Local headlines in the Denmark tab.</figcaption>
+         </figure>
+</div>
+<figure id="fc-shot-3" class="demo-screen">
+          <a href="../images/fincopilot/advisor-chat.webp" title="Open full-size screenshot"><img alt="Full phone view of FinCopilot chat with CFO, CRO and CIO replies, New chat, the advisor selector and the composer" decoding="async" loading="lazy" src="../images/fincopilot/advisor-chat.webp" width="860" height="2208"/></a>
+          <figcaption>The full scripted chat in the phone app. <a href="../images/fincopilot/advisor-chat.webp">Open the full-size screenshot</a>.</figcaption>
+         </figure>
+</div>
+            <div class="fc-roles">
+       <div data-view="0">
+        <p>FinCopilot calculates the plan before the AI sees it. If the briefing suggests setting money aside for December’s insurance bill, I can check whether the forecast already includes it.</p>
+        <details class="demo-extra fc-inside" open>
+         <summary>How the daily briefing comes together</summary>
+         <p>I wanted to be able to trace a message back to the figures and the news behind it. FinCopilot saves dated excerpts and source links, then combines a news summary with the household’s financial figures and goals.</p>
+       <figure>
+        <svg class="fc-flow" xmlns="http://www.w3.org/2000/svg" width="420" height="395" viewBox="0 0 420 395" role="img" aria-labelledby="briefing-flow-title">
+         <title id="briefing-flow-title">Saved news feeds the glance cards and combined summary. The summary and household context inform the daily report and its three key messages.</title>
+         <defs>
+          <marker id="briefing-flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path class="fc-flow-tip" d="M0 0L6 3L0 6Z"/></marker>
+         </defs>
+         <rect class="fc-flow-background" width="420" height="395" rx="16"/>
+         <g text-anchor="middle">
+          <rect class="fc-flow-card" x="72" y="16" width="276" height="64" rx="11"/>
+          <text class="fc-flow-label" x="210" y="43">Saved news</text>
+          <text class="fc-flow-detail" x="210" y="64">Excerpts, links and dates</text>
+          <path class="fc-flow-line" d="M210 80V96H102V108" marker-end="url(#briefing-flow-arrow)"/>
+          <path class="fc-flow-line" d="M210 96H318V108" marker-end="url(#briefing-flow-arrow)"/>
+          <rect class="fc-flow-card" x="12" y="112" width="180" height="64" rx="11"/>
+          <text class="fc-flow-label" x="102" y="139">Glance cards</text>
+          <text class="fc-flow-detail" x="102" y="160">World and Denmark</text>
+          <rect class="fc-flow-card" x="218" y="112" width="190" height="64" rx="11"/>
+          <text class="fc-flow-label" x="313" y="139">News summary</text>
+          <text class="fc-flow-detail" x="313" y="160">World, economy, Denmark</text>
+          <path class="fc-flow-line" d="M318 176V212" marker-end="url(#briefing-flow-arrow)"/>
+          <rect class="fc-flow-card" x="12" y="216" width="180" height="64" rx="11"/>
+          <text class="fc-flow-label" x="102" y="243">Household context</text>
+          <text class="fc-flow-detail" x="102" y="264">Figures and goals</text>
+          <path class="fc-flow-line" d="M192 248H214" marker-end="url(#briefing-flow-arrow)"/>
+          <rect class="fc-flow-card" x="218" y="216" width="190" height="64" rx="11"/>
+          <text class="fc-flow-label" x="313" y="243">Daily report</text>
+          <text class="fc-flow-detail" x="313" y="264">AI interpretation</text>
+          <path class="fc-flow-line" d="M318 280V298H210V311" marker-end="url(#briefing-flow-arrow)"/>
+          <g class="fc-flow-active">
+           <rect class="fc-flow-card" x="72" y="315" width="276" height="64" rx="11"/>
+           <text class="fc-flow-label" x="210" y="342">Three key messages</text>
+           <text class="fc-flow-detail" x="210" y="363">What to review today</text>
+          </g>
+         </g>
+        </svg>
        </figure>
-      </details>
-     </div>
-    </section>
-    <section class="case-section">
-     <div class="body-copy">
-      <h2>
-       Behind the interface
-      </h2>
-      <p>
-       FinCopilot started as a personal analytics project. Building it has become a way to explore the engineering behind connected, AI-assisted applications.
-      </p>
-      <p>
-       <strong>
-        Financial calculations should be reproducible, while AI should help explain and explore their results.
-       </strong>
-      </p>
-      <p>
-       I keep data imports, financial calculations and AI interpretation separate. Transactions become salary-cycle summaries; configured schedules drive forecasts; allocation rules turn the result into a plan. This makes the figures and assumptions easier to inspect when an explanation raises a question.
-      </p>
-      <p>
-       Gemini and Anthropic support AI interpretation, while <a href="https://enablebanking.com/" target="_blank" rel="noopener noreferrer">Enable Banking</a> connects bank data. The app is built with Python, Dash, Pandas and Plotly, with Nordnet trade imports and yfinance market data.
-      </p>
-      <p>
-       For me, the interesting challenge is connecting data, logic and AI into a system that remains understandable. It is an opportunity to develop my skills in data engineering, system design and applied AI.
-      </p>
-     </div>
-    </section>
+         <p>If a news card fails, the report can still finish. If an essential step fails, the previous report stays available. A retry reuses saved excerpts and completed summaries.</p>
+         <p>I built FinCopilot with Python, Dash, pandas and Plotly. <a href="https://enablebanking.com/" target="_blank" rel="noopener noreferrer">Enable Banking</a> connects bank data, Nordnet exports supply investment records and yfinance provides market prices. A common interface lets me work with models from OpenAI, Anthropic and Google.</p>
+        </details>
+       </div>
+       <div data-view="1">
+        <p>I can switch between world news and Danish headlines and follow each story back to its source. For this household, the question is when the new fares take effect.</p>
+        <p>Profiles can share public news and market data. Each household keeps its own financial records, settings and reports.</p>
+       </div>
+       <div data-view="2">
+       <p>I ask the CFO when the higher payments start, the CRO how much strain they put on the buffer and the CIO whether I should adjust the next purchase. I can switch advisors without starting the conversation again.</p>
+       <svg class="fc-flow" xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img" aria-labelledby="advisor-flow-title">
+          <title id="advisor-flow-title">The CFO, CRO and CIO share one conversation and the same financial context.</title>
+          <defs>
+           <marker id="advisor-flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path class="fc-flow-tip" d="M0 0L6 3L0 6Z"/></marker>
+          </defs>
+          <rect class="fc-flow-background" width="420" height="204" rx="16"/>
+          <g text-anchor="middle">
+           <g class="fc-flow-active">
+            <rect class="fc-flow-card" x="72" y="16" width="276" height="64" rx="11"/>
+            <text class="fc-flow-label" x="210" y="43">One conversation</text>
+            <text class="fc-flow-detail" x="210" y="64">Shared financial context</text>
+           </g>
+           <path class="fc-flow-line" d="M210 80V100H74V118" marker-end="url(#advisor-flow-arrow)"/>
+           <path class="fc-flow-line" d="M210 100V118" marker-end="url(#advisor-flow-arrow)"/>
+           <path class="fc-flow-line" d="M210 100H346V118" marker-end="url(#advisor-flow-arrow)"/>
+           <rect class="fc-flow-card" x="12" y="122" width="124" height="64" rx="11"/>
+           <text class="fc-flow-label" x="74" y="149">CFO</text>
+           <text class="fc-flow-detail" x="74" y="170">Cash flow</text>
+           <rect class="fc-flow-card" x="148" y="122" width="124" height="64" rx="11"/>
+           <text class="fc-flow-label" x="210" y="149">CRO</text>
+           <text class="fc-flow-detail" x="210" y="170">Downside risk</text>
+           <rect class="fc-flow-card" x="284" y="122" width="124" height="64" rx="11"/>
+           <text class="fc-flow-label" x="346" y="149">CIO</text>
+           <text class="fc-flow-detail" x="346" y="170">Investments</text>
+          </g>
+         </svg>
+      </div>
+      </div>
+     </section>
+    
     <section class="case-section">
      <div class="body-copy">
       <h2>Still building</h2>
       <p>FinCopilot remains an independent personal project, shaped by financial questions I encounter and engineering ideas I want to explore.</p>
-      <p>I share selected parts of that journey here: what I have built, the decisions behind it and what I am learning along the way.</p>
-      <p>FinCopilot is still evolving, just as my skills are. Each new challenge gives me a reason to learn something, apply it and improve what I have already built.</p>
+      <p>One question I keep coming back to is what happens when an investment falls unexpectedly. Could FinCopilot compare the move with similar funds, look for relevant news and show me where the evidence runs out?</p>
+      <p>That’s what I’d like to explore next.</p>
       <p>Interested in the project? <a href="mailto:abdul.kousa@gmail.com">Get in touch.</a></p>
      </div>
     </section>
@@ -387,5 +571,34 @@
   <script>
    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+  <script>
+  (() => {
+    document.querySelectorAll('.fc-tour').forEach(tour => {
+    const buttons = [...tour.querySelectorAll('.fc-select')];
+    const screens = buttons.map(button => document.getElementById(button.getAttribute('aria-controls')));
+    const news = tour.querySelector('.news-switch');
+    if (news) {
+      function showNews(active) {
+        news.querySelectorAll('button').forEach(button => {
+          button.setAttribute('aria-pressed',String(button === active));
+          document.getElementById(button.getAttribute('aria-controls')).hidden = button !== active;
+        });
+      }
+      news.querySelectorAll('button').forEach(button => button.addEventListener('click',()=>showNews(button)));
+      showNews(news.querySelector('button'));
+      news.hidden = false;
+    }
+    function select(index) {
+      tour.querySelectorAll('[data-view]').forEach(note => note.hidden = Number(note.dataset.view) !== index);
+      buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+      screens.forEach((screen, i) => screen.hidden = i !== index);
+    }
+    buttons.forEach((button,i) => button.addEventListener('click', () => select(i)));
+    select(0);
+    tour.querySelector('.fc-controls').hidden = false;
+    tour.classList.add('ready');
+    });
+  })();
+ </script>
  </body>
 </html>
