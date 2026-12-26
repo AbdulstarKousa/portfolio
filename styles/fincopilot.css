@@ -11,10 +11,9 @@
 .demo-step-copy h3, .fc-briefing h3 { font-size: 1.18rem; line-height: 1.35; margin: 1.6rem 0 .7rem; }
 
 .demo-step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 24px clamp(28px, 6vw, 72px); align-items: start; padding-block: 40px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
-.demo-step-copy { grid-column: 1; grid-row: 1; }
 .demo-step-copy .eyebrow { color: #21684b; font-size: .75rem; }
 .demo-screen { margin: 0; }
-.demo-step > .demo-screen, .demo-screen-group { grid-column: 2; grid-row: 1; width: min(100%, 340px); justify-self: center; }
+.demo-step > .demo-screen, .demo-screen-group { width: min(100%, 340px); justify-self: center; }
 .demo-screen img { display: block; width: 100%; height: auto; border: 1px solid #25392e; border-radius: 12px; }
 .demo-screen figcaption { margin-top: 10px; font-size: .85rem; line-height: 1.6; color: var(--muted); }
 .fc-flow { display: block; width: 100%; max-width: 420px; height: auto; margin: 1.4rem auto; }
@@ -32,7 +31,6 @@
 
 @media (max-width: 800px) {
   .demo-step, .fc-briefing { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .demo-step > .demo-screen, .demo-screen-group { grid-column: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
