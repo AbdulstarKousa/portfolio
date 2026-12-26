@@ -1,4 +1,5 @@
 /* Keep the phone screenshots at a readable width on the portfolio page. */
+.fincopilot-reading { --demo-accent: #1d4ed8; }
 .fincopilot-reading .case-hero { gap: 8px; }
 .fincopilot-reading .case-hero h1 { font-size: clamp(2.3rem, 6vw, 4rem); margin: 4px 0 12px; }
 .fincopilot-reading .case-lead { max-width: 720px; font-size: 1.15rem; }
@@ -8,29 +9,55 @@
 .demo-nav a { font-size: .9rem; }
 .demo-step-copy p { max-width: 720px; color: var(--muted); }
 .demo-step h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); line-height: 1.25; }
-.demo-step-copy h3, .fc-briefing h3 { font-size: 1.18rem; line-height: 1.35; margin: 1.6rem 0 .7rem; }
+.demo-step h3 { font-size: 1.18rem; line-height: 1.35; margin: 0 0 .7rem; }
+.demo-step h4 { font-size: 1rem; line-height: 1.4; margin: 0 0 .7rem; }
 
 .demo-step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 24px clamp(28px, 6vw, 72px); align-items: start; padding-block: 40px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
-.demo-step-copy .eyebrow { color: #21684b; font-size: .75rem; }
+.demo-feature { grid-template-columns: minmax(0, 370px) minmax(0, 1fr); column-gap: clamp(24px, 5vw, 60px); }
+.demo-feature > .demo-step-copy { grid-column: 1 / -1; }
+.demo-related { display: grid; gap: 20px; min-width: 0; }
+.demo-signal { scroll-margin-top: 24px; }
+.demo-step-copy .eyebrow { color: var(--demo-accent); font-size: .75rem; }
 .demo-screen { margin: 0; }
 .demo-step > .demo-screen, .demo-screen-group { width: min(100%, 340px); justify-self: center; }
-.demo-screen img { display: block; width: 100%; height: auto; border: 1px solid #25392e; border-radius: 12px; }
+.demo-signal .demo-screen-group { margin: 18px auto 0; }
+.demo-screen-narrow { width: min(100%, 340px); margin-inline: auto; }
+.demo-screen img { display: block; width: 100%; height: auto; border: 1px solid #273849; border-radius: 12px; }
 .demo-screen figcaption { margin-top: 10px; font-size: .85rem; line-height: 1.6; color: var(--muted); }
-.fc-flow { display: block; width: 100%; max-width: 420px; height: auto; margin: 1.4rem auto; }
+.demo-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 340px)); gap: 20px; justify-content: center; }
 
-.fc-briefing { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 40px; align-items: center; margin: 1rem 0 2rem; }
-.fc-briefing figure { margin: 0; }
-.fc-briefing p { color: var(--muted); }
-.fc-briefing .fc-flow { margin: 0 auto; }
+.demo-step-fincopilot { border-top-color: #9ab8e5; }
+.demo-subchapter { grid-column: 1 / -1; padding: clamp(14px, 3vw, 28px); background: #f7f9fd; border: 1px solid #d1dff2; border-radius: 16px; }
+.demo-example > .demo-preview { margin-top: 16px; }
+.demo-subchapter-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 24px clamp(24px, 5vw, 48px); align-items: center; }
+.demo-subchapter p { max-width: 720px; color: var(--muted); }
+.demo-subchapter p:last-child { margin-bottom: 0; }
+.demo-subchapter-grid + p { margin-top: 24px; }
+.demo-conversation-content { display: grid; gap: 20px; }
+
+.fc-flow { display: block; width: 100%; max-width: 420px; height: auto; margin-inline: auto; }
+.fc-flow-background { fill: var(--accent-soft); }
+.fc-flow-card { fill: #fff; stroke: #b6cbed; }
+.fc-flow-label { fill: #163767; font-size: 17px; font-weight: 750; }
+.fc-flow-detail { fill: #455f80; font-size: 14px; }
+.fc-flow-line { fill: none; stroke: #4a71aa; stroke-width: 1.6; }
+.fc-flow-tip { fill: #4a71aa; }
+.fc-flow-active .fc-flow-card { fill: #1d4d95; stroke: #1d4d95; }
+.fc-flow-active .fc-flow-label { fill: #fff; }
+.fc-flow-active .fc-flow-detail { fill: #e0ecff; }
 
 .demo-extra { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 16px; }
-.demo-extra summary { cursor: pointer; font-size: .85rem; line-height: 1.6; color: #21684b; font-weight: 600; }
-.demo-extra summary:focus-visible { outline: 2px solid #21684b; outline-offset: 5px; }
+.demo-extra summary { cursor: pointer; font-size: .9rem; line-height: 1.6; color: var(--demo-accent); font-weight: 700; }
+.demo-extra summary:focus-visible { outline: 2px solid var(--demo-accent); outline-offset: 5px; }
 .demo-extra[open] summary { margin-bottom: 20px; }
+.demo-preview { margin-top: 0; border: 0; padding: 0; }
+.demo-preview > summary { width: fit-content; max-width: 100%; margin-inline-start: auto; padding: 10px 16px; border: 1px solid #b6cbed; border-radius: 10px; background: var(--accent-soft); }
+.demo-preview > summary:hover, .demo-preview[open] > summary { background: #e0ecff; }
 .fincopilot-reading .case-next { padding-bottom: 40px; }
 
 @media (max-width: 800px) {
-  .demo-step, .fc-briefing { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .demo-step, .demo-subchapter-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .demo-preview > summary { margin-inline-start: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {

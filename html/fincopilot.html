@@ -29,7 +29,7 @@
   <meta content="https://www.abdulkousa.com/images/branding/abdul-kousa-cover.jpg" name="twitter:image"/>
   <meta content="Abdul Kousa, AI &amp; Data Consultant" name="twitter:image:alt"/>
   <meta content="https://www.abdulkousa.com/html/fincopilot.html" property="og:url"/>
-  <link href="../styles/fincopilot.css?v=11" rel="stylesheet"/>
+  <link href="../styles/fincopilot.css?v=9" rel="stylesheet"/>
  </head>
  <body>
   <header class="site-header">
@@ -117,7 +117,7 @@
      Bringing everything into one workflow started as a practical solution to a personal problem. Over time, it became an opportunity to explore data integration, financial modelling and applied AI through a system I use myself.
     </p>
     <p>
-     The walkthrough below follows a monthly review in the working application, using synthetic financial data. The briefing and chat examples are scripted for illustration.
+     The walkthrough below follows a monthly review in the working application, using synthetic financial data.
     </p>
     <section aria-labelledby="step-title-1" class="demo-step" id="step-1">
      <div class="demo-step-copy">
@@ -153,10 +153,7 @@
        The Review tab compares a completed salary cycle with the configured plan, with categories and transactions underneath.
       </p>
       <p>
-       The review flags six restaurant purchases against a typical one per cycle. I can open the transactions to see what changed.
-      </p>
-      <p>
-       One challenge was handling overlapping bank statements. Two lunches at the same café can cost exactly the same amount on the same day. I wanted to keep both purchases without counting either one twice.
+       The review flags six restaurant purchases against a typical one per cycle. Following that change into its transactions shows how a monthly total becomes something I can investigate.
       </p>
      </div>
      <figure class="demo-screen">
@@ -178,7 +175,7 @@
        The Forecast tab uses configured income, expense schedules and planned allocations to show what a coming month might leave available.
       </p>
       <p>
-       December brings an annual insurance bill. It’s easy to overlook when I’m thinking about what I usually spend, so I like being able to see how it changes the savings target for that month.
+       A scheduled annual expense sits alongside the regular commitments. It gives the forecast a concrete assumption to inspect, rather than treating every month as identical.
       </p>
      </div>
      <figure class="demo-screen">
@@ -222,10 +219,10 @@
        The Signal view in Invest brings market conditions, price history and configured entry signals together.
       </p>
       <p>
-       A 5% drop can be unusual for one investment and fairly routine for another. In automatic mode, the threshold adapts to the investment’s volatility. I can see how far the price has fallen and which entry conditions have been met.
+       For the selected investment, I can see the drawdown and which entry conditions have been met.
       </p>
       <p>
-       The app also includes gradual purchase limits and entry and exit alerts. I decide whether to place a trade.
+       The app also includes gradual purchase limits and entry and exit alerts. These are tools for review; trades remain manual.
       </p>
      </div>
      <div class="demo-screen-group">
@@ -235,13 +232,6 @@
         The drawdown and entry conditions for the selected investment.
        </figcaption>
       </figure>
-      <details class="demo-extra">
-       <summary>See how the automatic signal works</summary>
-       <svg class="fc-flow" xmlns="http://www.w3.org/2000/svg" width="420" height="372" viewBox="0 0 420 372" role="img">
-<title>Price moves inform a drawdown threshold. A confirmed signal can trigger a phone alert. The trade is manual.</title><defs><marker id="signal-flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#52846c"/></marker></defs>
-<rect width="420" height="372" fill="#f3f7f4" rx="18"/>
-<g font-family="Raleway,Arial,sans-serif" text-anchor="middle" fill="#163a30"><rect x="32" y="16" width="356" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="210.0" y="42" font-weight="bold" font-size="17" fill="#163a30">Compare price movements</text><text x="210.0" y="63" font-size="15" fill="#446454">How volatile is this fund?</text><path d="M210 79v26" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#signal-flow-arrow)"/><rect x="32" y="108" width="356" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="210.0" y="134" font-weight="bold" font-size="17" fill="#163a30">Set the drawdown threshold</text><text x="210.0" y="155" font-size="15" fill="#446454">Adjust for recent volatility</text><path d="M210 171v26" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#signal-flow-arrow)"/><rect x="32" y="200" width="356" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="210.0" y="226" font-weight="bold" font-size="17" fill="#163a30">Check for confirmation</text><text x="210.0" y="247" font-size="15" fill="#446454">Moving average or market volatility</text><path d="M210 263v26" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#signal-flow-arrow)"/><rect x="32" y="292" width="356" height="63" rx="10" fill="#175840" stroke="#175840"/><text x="210.0" y="318" font-weight="bold" font-size="17" fill="white">Send an alert if conditions hold</text><text x="210.0" y="339" font-size="15" fill="#d4eee2">I decide whether to trade</text></g></svg>
-      </details>
       <details class="demo-extra">
        <summary>
         See the entry rule settings
@@ -289,18 +279,7 @@
        The FinCopilot tab brings together a daily briefing and chat. The briefing draws on financial summaries, holdings and saved news to highlight what may deserve attention.
       </p>
       <p>
-       I can pick up a question from the briefing and follow it through in chat. This month, I’d start with the insurance bill. Has the plan already allowed for it?
-      </p>
-      <h3>Different perspectives, one conversation</h3>
-      <p>
-       I can switch between AI advisors as the conversation develops. Each takes a different view of the same household finances.
-      </p>
-      <svg class="fc-flow" xmlns="http://www.w3.org/2000/svg" width="420" height="207" viewBox="0 0 420 207" role="img">
-<title>Switch between finance, investment and risk advisors in one conversation.</title><defs><marker id="advisor-roles-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#52846c"/></marker></defs>
-<rect width="420" height="207" fill="#f3f7f4" rx="18"/>
-<g font-family="Raleway,Arial,sans-serif" text-anchor="middle" fill="#163a30"><rect x="78" y="17" width="264" height="63" rx="10" fill="#175840" stroke="#175840"/><text x="210.0" y="43" font-weight="bold" font-size="17" fill="white">One conversation</text><text x="210.0" y="64" font-size="15" fill="#d4eee2">Shared financial context</text><path d="M210 80V98H74V118" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#advisor-roles-arrow)"/><path d="M210 80V118" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#advisor-roles-arrow)"/><path d="M210 98H346V118" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#advisor-roles-arrow)"/><rect x="12" y="121" width="124" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="74.0" y="147" font-weight="bold" font-size="17" fill="#163a30">CFO</text><text x="74.0" y="168" font-size="15" fill="#446454">Cash flow</text><rect x="148" y="121" width="124" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="210.0" y="147" font-weight="bold" font-size="17" fill="#163a30">CIO</text><text x="210.0" y="168" font-size="15" fill="#446454">Investments</text><rect x="284" y="121" width="124" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="346.0" y="147" font-weight="bold" font-size="17" fill="#163a30">CRO</text><text x="346.0" y="168" font-size="15" fill="#446454">Risk</text></g></svg>
-      <p>
-       I might ask the CFO how much we can set aside after paying the premium, then ask the CRO what happens if another bill arrives before payday. If that leaves less to invest, I can ask the CIO how a smaller purchase would affect the portfolio.
+       I can chat with FinCopilot about the cash buffer, portfolio balance or next surplus, then ask follow-up questions to explore the explanation. It gives me another way to understand the figures and decide what to look at more closely.
       </p>
      </div>
      <div class="demo-screen-group">
@@ -317,7 +296,7 @@
        <figure class="demo-screen">
         <img alt="Scripted chat with the CFO and CRO advisors reviewing the same plan" decoding="async" height="1450" loading="lazy" src="../images/fincopilot/advisor-chat.webp" width="860"/>
         <figcaption>
-         A scripted conversation with the CFO and CRO about the same plan.
+         Two advisors discuss the same plan in an example conversation.
         </figcaption>
        </figure>
       </details>
@@ -328,35 +307,31 @@
       <h2>
        Behind the interface
       </h2>
-      <p><strong>Financial calculations should be reproducible, while AI should help explain and explore their results.</strong></p>
-      <p>I keep data imports, financial calculations and AI interpretation separate. Transactions become salary-cycle summaries, scheduled bills feed the forecast and allocation rules turn the result into a plan. If the AI suggests deducting the insurance premium a second time, I can check the original calculation.</p>
-     </div>
-     <div class="fc-briefing">
-      <div>
-       <h3>How the daily briefing comes together</h3>
-       <p>I wanted the briefing to reflect what was happening around me and what mattered to my own finances.</p>
-       <p>FinCopilot saves news excerpts with their dates and source links. The AI prepares short highlights and a broader summary. It combines that summary with my financial figures and personal context to write a daily report, then picks out three key messages.</p>
-       <p>The report can still run if a news card fails. If an essential step fails, the previous report stays available. When I try again, FinCopilot reuses saved excerpts and completed summaries.</p>
-      </div>
-      <figure>
-       <svg class="fc-flow" xmlns="http://www.w3.org/2000/svg" width="420" height="422" viewBox="0 0 420 422" role="img">
-<title>Saved news feeds the highlights and summary. The summary and household context inform the report and its three key messages.</title><defs><marker id="briefing-flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#52846c"/></marker></defs>
-<rect width="420" height="422" fill="#f3f7f4" rx="18"/>
-<g font-family="Raleway,Arial,sans-serif" text-anchor="middle" fill="#163a30"><rect x="81" y="18" width="258" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="210.0" y="44" font-weight="bold" font-size="17" fill="#163a30">Saved news</text><text x="210.0" y="65" font-size="15" fill="#446454">Excerpts, links and dates</text><path d="M210 81V96H108V112" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#briefing-flow-arrow)"/><path d="M210 81V96H312V112" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#briefing-flow-arrow)"/><rect x="14" y="115" width="188" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="108.0" y="141" font-weight="bold" font-size="17" fill="#163a30">Highlights</text><text x="108.0" y="162" font-size="15" fill="#446454">World and Denmark</text><rect x="218" y="115" width="188" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="312.0" y="141" font-weight="bold" font-size="17" fill="#163a30">AI summary</text><text x="312.0" y="162" font-size="15" fill="#446454">News and economy</text><path d="M312 178V212" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#briefing-flow-arrow)"/><rect x="14" y="215" width="188" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="108.0" y="241" font-weight="bold" font-size="17" fill="#163a30">Household</text><text x="108.0" y="262" font-size="15" fill="#446454">Figures and goals</text><path d="M202 246H215" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#briefing-flow-arrow)"/><rect x="218" y="215" width="188" height="63" rx="10" fill="#175840" stroke="#175840"/><text x="312.0" y="241" font-weight="bold" font-size="17" fill="white">Daily report</text><text x="312.0" y="262" font-size="15" fill="#d4eee2">AI interpretation</text><path d="M312 278V300H210V325" fill="none" stroke="#52846c" stroke-width="1.5" marker-end="url(#briefing-flow-arrow)"/><rect x="81" y="328" width="258" height="63" rx="10" fill="#fff" stroke="#c6dacf"/><text x="210.0" y="354" font-weight="bold" font-size="17" fill="#163a30">Three key messages</text><text x="210.0" y="375" font-size="15" fill="#446454">What to review today</text></g></svg>
-       <figcaption>The news summary and household figures come together in the daily report.</figcaption>
-      </figure>
-     </div>
-     <div class="body-copy">
-      <p>Household profiles can share public news and market data. Each profile keeps its own financial records, settings and reports.</p>
-      <p>I built FinCopilot with Python, Dash, pandas and Plotly. <a href="https://enablebanking.com/" target="_blank" rel="noopener noreferrer">Enable Banking</a> connects bank data, Nordnet exports supply investment records and yfinance provides market prices. A common interface lets me work with models from OpenAI, Anthropic and Google.</p>
+      <p>
+       FinCopilot started as a personal analytics project. Building it has become a way to explore the engineering behind connected, AI-assisted applications.
+      </p>
+      <p>
+       <strong>
+        Financial calculations should be reproducible, while AI should help explain and explore their results.
+       </strong>
+      </p>
+      <p>
+       I keep data imports, financial calculations and AI interpretation separate. Transactions become salary-cycle summaries; configured schedules drive forecasts; allocation rules turn the result into a plan. This makes the figures and assumptions easier to inspect when an explanation raises a question.
+      </p>
+      <p>
+       Gemini and Anthropic support AI interpretation, while <a href="https://enablebanking.com/" target="_blank" rel="noopener noreferrer">Enable Banking</a> connects bank data. The app is built with Python, Dash, Pandas and Plotly, with Nordnet trade imports and yfinance market data.
+      </p>
+      <p>
+       For me, the interesting challenge is connecting data, logic and AI into a system that remains understandable. It is an opportunity to develop my skills in data engineering, system design and applied AI.
+      </p>
      </div>
     </section>
     <section class="case-section">
      <div class="body-copy">
       <h2>Still building</h2>
       <p>FinCopilot remains an independent personal project, shaped by financial questions I encounter and engineering ideas I want to explore.</p>
-      <p>One question I keep coming back to is what happens when an investment falls unexpectedly. Could FinCopilot compare the move with similar funds, look for relevant news and show me where the evidence runs out?</p>
-      <p>That’s what I’d like to explore next.</p>
+      <p>I share selected parts of that journey here: what I have built, the decisions behind it and what I am learning along the way.</p>
+      <p>FinCopilot is still evolving, just as my skills are. Each new challenge gives me a reason to learn something, apply it and improve what I have already built.</p>
       <p>Interested in the project? <a href="mailto:abdul.kousa@gmail.com">Get in touch.</a></p>
      </div>
     </section>
