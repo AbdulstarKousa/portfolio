@@ -38,6 +38,18 @@
    .demo-article .demo-extra + .demo-extra {margin-top:1rem}
    .demo-article .fc-engineering p,.demo-article .demo-example p {max-width:74ch;line-height:1.7}
 
+   .demo-article .fc-question {
+    margin: 1.5rem 0;
+    padding: 0.35rem 0 0.35rem 1.25rem;
+    border-left: 3px solid #21684b;
+    color: #21684b;
+    font-size: 1.08rem;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.7;
+    max-width: 68ch;
+   }
+
    .demo-article .fc-flow {display:block;width:100%;height:auto;max-width:420px;margin:1.25rem auto;font:15px Raleway,Arial,sans-serif}
    .fc-flow .fc-flow-background {fill:#eff6f2}
    .fc-flow .fc-flow-card {fill:white;stroke:#bfd7cb}
@@ -180,32 +192,48 @@
       01 Overview
      </a>
      <a href="#step-2">
-      02 Review
+      02 Spending Review
      </a>
      <a href="#step-3">
       03 Forecast
      </a>
      <a href="#step-4">
-      04 Invest
+      04 Portfolio
      </a>
-     <a href="#step-5">05 Signal</a>
+     <a href="#step-5">
+      05 Market Signals
+     </a>
      <a href="#step-6">
-      06 Plan
+      06 Allocation Plan
      </a>
      <a href="#step-7">
-      07 FinCopilot
+      07 AI Financial Copilot
      </a>
     </nav>
    </header>
    <article aria-label="FinCopilot project walkthrough" class="container demo-article">
     <p>
-     My financial information was spread across bank transactions, investment records and separate income and expense plans.
+     My financial information was spread across bank transactions, investment records and separate income and expense plans. Even answering a seemingly simple question often meant looking in several places.
     </p>
+
+    <blockquote class="fc-question">
+     How much can I invest this month once I’ve accounted for the bills ahead?
+    </blockquote>
+
     <p>
-     Bringing everything into one workflow started as a practical solution to a personal problem. Over time, it became an opportunity to explore data integration, financial modelling and applied AI through a system I use myself.
+     Bringing everything together started as a practical solution to a personal problem. Over time, it became an opportunity to explore data integration, financial modelling and applied AI through a system I use myself.
     </p>
+
     <p>
-     The walkthrough follows a demo household in the working app. The household records and market prices are simulated, and the briefing and chat are scripted.
+     As the project evolved, another question emerged.
+    </p>
+
+    <blockquote class="fc-question">
+     How could I use a language model to explain the plan while keeping the financial calculations reproducible?
+    </blockquote>
+
+    <p>
+     This walkthrough follows a demo household in the working app. The household records and market prices are simulated, and the briefing and chat are scripted.
     </p>
     <section aria-labelledby="step-title-1" class="demo-step" id="step-1">
      <div class="demo-step-copy">
@@ -216,7 +244,7 @@
        Where do I stand?
       </h2>
       <p>
-       The Overview tab brings financial progress, portfolio value and cash balance together. I designed it as a starting point before looking at individual transactions or holdings.
+       I start by checking how much I’ve saved, what my investments are worth and how much cash I have available.
       </p>
       <p>
        Surplus over time shows which salary cycles met the savings target. A red bar marks a month I can open in Review to see what drove the shortfall.
@@ -238,10 +266,10 @@
        What changed?
       </h2>
       <p>
-       The Review tab compares a completed salary cycle with the configured plan, with categories and transactions underneath.
+      The Review tab compares a completed salary cycle with the configured plan, breaking down spending by category. When a category is over budget, I can open the transactions behind it.
       </p>
       <p>
-       Habits Watch compares spending with previous cycles. This month it flags six restaurant purchases against a typical one, along with higher grocery and pharmacy spending. I can open each finding to see the transactions behind it.
+      Habits Watch compares spending with previous cycles. This month, it flags six restaurant purchases compared with the usual one, alongside higher grocery and pharmacy spending.
       </p>
      </div>
      <div class="fc-stage"><figure class="demo-screen">
@@ -260,10 +288,10 @@
        What is coming up?
       </h2>
       <p>
-       The Forecast tab uses configured income, expense schedules and planned allocations to show what a coming month might leave available.
+       I use income and expense schedules to estimate how much will be left at the end of the next salary cycle.
       </p>
       <p>
-       December brings an annual insurance bill. It’s easy to overlook when I’m thinking about what I usually spend, so I like being able to see how it changes the savings target for that month.
+       December’s annual insurance bill reduces the forecast surplus by 2,600 DKK, leaving about 9,600 DKK. A forecast based on a typical month would have missed that bill.
       </p>
      </div>
      <div class="fc-stage"><figure class="demo-screen">
@@ -285,7 +313,7 @@
        The Portfolio view brings the overall trend, individual holdings and target weights together. The example pairs IWDA.AS (iShares Core MSCI World) as the core holding with HEAL.AS (iShares Healthcare Innovation) as the tactical position.
       </p>
       <p>
-       I can check how far the current weights are from my targets. Those same targets feed the suggested purchases in the <a href="#step-6">Plan tab</a>.
+      IWDA accounts for 93.3% of the portfolio against a 90% target. This gives me a reason to review whether the next purchase should follow my regular investment schedule or help bring the portfolio closer to its target allocation.
       </p>
      </div>
 <div class="fc-controls" hidden role="group" aria-labelledby="step-title-4"><button type="button" class="fc-select" aria-controls="view-4-0" aria-pressed="false"><span class="fc-index">01</span><span><b>Portfolio</b><small>See how the holdings compare with their target weights.</small></span><span aria-hidden="true">→</span></button>
@@ -307,14 +335,16 @@
           <figcaption>Portfolio results against benchmarks and by strategy.</figcaption>
          </figure>
 </div>
+
 <div class="fc-roles"><p data-view="2">I compare the same amounts invested on the same dates, then look at how Core and Tactical contributed to the result.</p></div>
+
 </section>
     <section class="demo-step fc-tour" id="step-5" aria-labelledby="step-title-5">
      <div class="fc-intro">
       <p class="eyebrow">A month with FinCopilot / 05</p>
       <h2 id="step-title-5">When is a drop worth a closer look?</h2>
       <p>A 5% fall might be unusual for one fund and routine for another. In automatic mode, FinCopilot uses volatility to set the size of the drop I want to watch for.</p>
-      <p>Here, the fund has fallen from its 52-week high, but the drop is still too small to trigger an alert. Even after it crosses the threshold, I look for confirmation from a moving average or market volatility. I decide whether to trade.</p>
+      <p>Here, IWDA is near its 52-week high. The rule requires a drop of at least 4.2% and confirmation from a moving average or market volatility. An alert prompts me to review the fund. I decide whether to trade.</p>
      </div>
 <div class="fc-controls" hidden role="group" aria-labelledby="step-title-5"><button type="button" class="fc-select" aria-controls="view-5-0" aria-pressed="false"><span class="fc-index">01</span><span><b>Current signal</b><small>Check the drawdown and which conditions are met.</small></span><span aria-hidden="true">→</span></button>
 <button type="button" class="fc-select" aria-controls="view-5-1" aria-pressed="false"><span class="fc-index">02</span><span><b>How it works</b><small>Follow the checks that lead to an alert.</small></span><span aria-hidden="true">→</span></button>
@@ -373,7 +403,10 @@
        The Plan tab helps me review where the expected surplus should go: investing, tax, savings for kids, a cash buffer and an opportunity reserve.
       </p>
       <p>
-       The priorities, allocation amounts and cash-buffer target are configurable. Planned amounts sit beside recorded progress, so I can see what has been covered and what still needs attention before making transfers or placing trades.
+       The priorities, allocation amounts and cash-buffer target are configurable. Planned amounts sit beside recorded progress, so I can see what has already been covered and what still needs attention.
+      </p>
+      <p>
+       In December, for example, the plan shows 2,000 DKK invested towards a 5,000 DKK goal. That leaves 3,000 DKK to review before placing another order.
       </p>
      </div>
 <div class="fc-controls" hidden role="group" aria-labelledby="step-title-6"><button type="button" class="fc-select" aria-controls="view-6-0" aria-pressed="false"><span class="fc-index">01</span><span><b>Monthly plan</b><small>Compare planned allocations with the amounts already set aside.</small></span><span aria-hidden="true">→</span></button>
@@ -469,9 +502,20 @@
           </g>
          </g>
         </svg>
-       </figure>
-         <p>If a news card fails, the report can still finish. If an essential step fails, the previous report stays available. A retry reuses saved excerpts and completed summaries.</p>
-         <p>I built FinCopilot with Python, Dash, pandas and Plotly. <a href="https://enablebanking.com/" target="_blank" rel="noopener noreferrer">Enable Banking</a> connects bank data, Nordnet exports supply investment records and yfinance provides market prices. A common interface lets me work with models from OpenAI, Anthropic and Google.</p>
+        </figure>
+        <p>
+          If a news card fails, the report can still finish. If an essential step fails, the previous report stays available. A retry reuses saved excerpts and completed summaries.
+        </p>
+        <!-- Financial calculations and AI interpretation -->
+        <p>
+          One design decision was to keep financial calculations independent of the language model. Given the same inputs and allocation rules, the financial results should remain reproducible regardless of which model interprets them.
+        </p>
+        <p>
+          This separation also allows me to experiment with different models, compare their explanations and evaluate how reliably they interpret the same financial context.
+        </p>
+        <p>
+          I built FinCopilot with Python, Dash, pandas and Plotly. <a href="https://enablebanking.com/" target="_blank" rel="noopener noreferrer">Enable Banking</a> connects bank data, Nordnet exports supply investment records and yfinance provides market prices. A common interface lets me work with models from OpenAI, Anthropic and Google.
+        </p>
         </details>
        </div>
        <div data-view="1">
