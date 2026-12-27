@@ -54,6 +54,7 @@
 .demo-preview > summary { width: fit-content; max-width: 100%; margin-inline-start: auto; padding: 10px 16px; border: 1px solid #b6cbed; border-radius: 10px; background: var(--accent-soft); }
 .demo-preview > summary:hover, .demo-preview[open] > summary { background: #e0ecff; }
 .fincopilot-reading .case-next { padding-bottom: 40px; }
+.fincopilot-reading .fincopilot-closing { border-top: 1px solid var(--line); border-bottom: 0; }
 
 @media (max-width: 800px) {
   .demo-step, .demo-subchapter-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }

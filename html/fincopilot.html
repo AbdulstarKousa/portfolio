@@ -29,7 +29,7 @@
   <meta content="https://www.abdulkousa.com/images/branding/abdul-kousa-cover.jpg" name="twitter:image"/>
   <meta content="Abdul Kousa, AI &amp; Data Consultant" name="twitter:image:alt"/>
   <meta content="https://www.abdulkousa.com/html/fincopilot.html" property="og:url"/>
-  <link href="../styles/fincopilot.css?v=14" rel="stylesheet"/>
+  <link href="../styles/fincopilot.css?v=15" rel="stylesheet"/>
   <style>
    .fc-engineering .briefing-copy {max-width:74ch;margin:2rem 0} .briefing-copy figure {margin:1.6rem auto;max-width:420px}
    .demo-article .demo-screen img {height:auto;max-width:100%}
@@ -88,9 +88,14 @@
 .fc-stage img{display:block;width:100%;height:auto}
 .fc-roles{grid-area:roles}
 .fc-roles .fc-flow{margin-bottom:0}
-@media(min-width:801px){.fc-tour.ready .fc-stage{position:sticky;top:24px}}
+@media(min-width:801px){
+ .demo-article .fc-tour{grid-template-areas:"story screen";grid-template-rows:auto}
+ .fc-story{display:grid;grid-area:story;grid-template-areas:"intro" "controls" "roles"}
+ .demo-article > .demo-step > :is(.demo-step-copy, .fc-story, .fc-stage){position:sticky;top:24px}
+}
 @media(max-width:800px){
-.demo-article .fc-tour{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "controls" "screen" "roles"}
+.demo-article .fc-tour{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "controls" "screen" "roles";reading-flow:grid-rows}
+.fc-story{display:contents}
 .fc-controls{display:grid;grid-template-columns:1fr 1fr;gap:6px;border:0;margin:6px 0 20px}
 .fc-select{display:block;text-align:center;padding:11px 3px;border:1px solid #c9d6ce;border-radius:6px}
 .fc-select small,.fc-select span:last-child,.fc-index{display:none}
@@ -251,7 +256,7 @@
       </p>
      </div>
      <div class="fc-stage"><figure class="demo-screen">
-      <a title="Open full-size screenshot" href="../images/fincopilot/overview.webp"><img alt="Overview with the portfolio card collapsed and monthly surplus bars in green above target and red below target" decoding="async" fetchpriority="high" src="../images/fincopilot/overview.webp" width="860" height="1948"/></a>
+      <a title="Open full-size screenshot" href="../images/fincopilot/overview.webp"><img alt="Overview with the portfolio card collapsed and monthly surplus bars in green above target and red below target" decoding="async" fetchpriority="high" src="../images/fincopilot/overview.webp" width="860" height="1972"/></a>
       <figcaption>
        The headline figures and the monthly savings target in one view.
       </figcaption>
@@ -273,7 +278,7 @@
       </p>
      </div>
      <div class="fc-stage"><figure class="demo-screen">
-      <a title="Open full-size screenshot" href="../images/fincopilot/review.webp"><img alt="Salary-cycle review with Habits Watch flagging restaurant, grocery and health spending" decoding="async" loading="lazy" src="../images/fincopilot/review.webp" width="860" height="1942"/></a>
+      <a title="Open full-size screenshot" href="../images/fincopilot/review.webp"><img alt="Salary-cycle review with Habits Watch flagging restaurant, grocery and health spending" decoding="async" loading="lazy" src="../images/fincopilot/review.webp" width="860" height="1966"/></a>
       <figcaption>
        Two spending spikes and a rise in restaurant visits.
       </figcaption>
@@ -295,13 +300,14 @@
       </p>
      </div>
      <div class="fc-stage"><figure class="demo-screen">
-      <a title="Open full-size screenshot" href="../images/fincopilot/forecast.webp"><img alt="December forecast showing a scheduled insurance expense and its impact on the savings target" decoding="async" loading="lazy" src="../images/fincopilot/forecast.webp" width="860" height="1128"/></a>
+      <a title="Open full-size screenshot" href="../images/fincopilot/forecast.webp"><img alt="December forecast showing a scheduled insurance expense and its impact on the savings target" decoding="async" loading="lazy" src="../images/fincopilot/forecast.webp" width="860" height="1256"/></a>
       <figcaption>
        The month ahead, with its assumptions visible.
       </figcaption>
      </figure></div>
     </section>
     <section aria-labelledby="step-title-4" class="demo-step fc-tour" id="step-4">
+     <div class="fc-story">
      <div class="fc-intro">
       <p class="eyebrow">
        A month with FinCopilot / 04
@@ -320,26 +326,27 @@
 <button type="button" class="fc-select" aria-controls="view-4-1" aria-pressed="false"><span class="fc-index">02</span><span><b>Market</b><small>Check equities, bond yields, currencies and volatility.</small></span><span aria-hidden="true">→</span></button>
 <button type="button" class="fc-select" aria-controls="view-4-2" aria-pressed="false"><span class="fc-index">03</span><span><b>Performance</b><small>Compare returns with benchmarks over the same holding periods.</small></span><span aria-hidden="true">→</span></button>
 </div>
+<div class="fc-roles"><p data-view="2">I compare the same amounts invested on the same dates, then look at how Core and Tactical contributed to the result.</p></div>
+     </div>
 <div class="fc-stage" aria-live="polite"><figure id="view-4-0" class="demo-screen">
-      <a title="Open full-size screenshot" href="../images/fincopilot/invest.webp"><img alt="Invest Portfolio view with a three-month value chart mostly above the entry line, a positive daily move, and core and tactical weights" decoding="async" loading="lazy" src="../images/fincopilot/invest.webp" width="860" height="2702"/></a>
+      <a title="Open full-size screenshot" href="../images/fincopilot/invest.webp"><img alt="Invest Portfolio view with a three-month value chart mostly above the entry line, a positive daily move, and core and tactical weights" decoding="async" loading="lazy" src="../images/fincopilot/invest.webp" width="860" height="2726"/></a>
       <figcaption>
        Three months of portfolio value, with the latest day’s move and the target weights.
       </figcaption>
      </figure>
 <figure id="view-4-1" class="demo-screen">
-          <a title="Open full-size screenshot" href="../images/fincopilot/market.webp"><img alt="Market snapshot showing equity, volatility, yield, currency, gold and oil indicators" decoding="async" loading="lazy" src="../images/fincopilot/market.webp" width="860" height="772"/></a>
+          <a title="Open full-size screenshot" href="../images/fincopilot/market.webp"><img alt="Market snapshot showing equity, volatility, yield, currency, gold and oil indicators" decoding="async" loading="lazy" src="../images/fincopilot/market.webp" width="860" height="796"/></a>
           <figcaption>Market conditions at a glance.</figcaption>
          </figure>
 <figure id="view-4-2" class="demo-screen">
-          <a title="Open full-size screenshot" href="../images/fincopilot/performance.webp"><img alt="Performance view comparing the portfolio with market benchmarks and showing Core and Tactical returns" decoding="async" loading="lazy" src="../images/fincopilot/performance.webp" width="860" height="2038"/></a>
+          <a title="Open full-size screenshot" href="../images/fincopilot/performance.webp"><img alt="Performance view comparing the portfolio with market benchmarks and showing Core and Tactical returns" decoding="async" loading="lazy" src="../images/fincopilot/performance.webp" width="860" height="2062"/></a>
           <figcaption>Portfolio results against benchmarks and by strategy.</figcaption>
          </figure>
 </div>
 
-<div class="fc-roles"><p data-view="2">I compare the same amounts invested on the same dates, then look at how Core and Tactical contributed to the result.</p></div>
-
 </section>
     <section class="demo-step fc-tour" id="step-5" aria-labelledby="step-title-5">
+     <div class="fc-story">
      <div class="fc-intro">
       <p class="eyebrow">A month with FinCopilot / 05</p>
       <h2 id="step-title-5">When is a drop worth a closer look?</h2>
@@ -350,8 +357,10 @@
 <button type="button" class="fc-select" aria-controls="view-5-1" aria-pressed="false"><span class="fc-index">02</span><span><b>How it works</b><small>Follow the checks that lead to an alert.</small></span><span aria-hidden="true">→</span></button>
 <button type="button" class="fc-select" aria-controls="view-5-2" aria-pressed="false"><span class="fc-index">03</span><span><b>Entry settings</b><small>Choose the threshold and confirmations for a fund.</small></span><span aria-hidden="true">→</span></button>
 </div>
+<div class="fc-roles"></div>
+     </div>
 <div class="fc-stage" aria-live="polite"><figure id="view-5-0" class="demo-screen">
-         <a title="Open full-size screenshot" href="../images/fincopilot/signal.webp"><img alt="Invest Signal view showing the selected ticker’s drawdown checks and a No entry signal status" decoding="async" loading="lazy" src="../images/fincopilot/signal.webp" width="860" height="1274"/></a>
+         <a title="Open full-size screenshot" href="../images/fincopilot/signal.webp"><img alt="Invest Signal view showing the selected ticker’s drawdown checks and a No entry signal status" decoding="async" loading="lazy" src="../images/fincopilot/signal.webp" width="860" height="1298"/></a>
          <figcaption>
           The drawdown is smaller than the required drop, so the view shows “No entry signal.”
          </figcaption>
@@ -383,15 +392,15 @@
           </g>
          </svg><figcaption>The automatic rule checks the size of the drop and looks for confirmation.</figcaption></figure>
 <figure id="view-5-2" class="demo-screen">
-          <a title="Open full-size screenshot" href="../images/fincopilot/automation.webp"><img alt="Entry rule form with ticker, drawdown, moving-average and VIX controls" decoding="async" loading="lazy" src="../images/fincopilot/automation.webp" width="860" height="1222"/></a>
+          <a title="Open full-size screenshot" href="../images/fincopilot/automation.webp"><img alt="Entry rule form with ticker, drawdown, moving-average and VIX controls" decoding="async" loading="lazy" src="../images/fincopilot/automation.webp" width="860" height="1396"/></a>
           <figcaption>
            The entry rule form lets me choose which conditions to watch for a ticker.
           </figcaption>
          </figure>
 </div>
-<div class="fc-roles"></div>
 </section>
     <section aria-labelledby="step-title-6" class="demo-step fc-tour" id="step-6">
+     <div class="fc-story">
      <div class="fc-intro">
       <p class="eyebrow">
        A month with FinCopilot / 06
@@ -412,20 +421,22 @@
 <div class="fc-controls" hidden role="group" aria-labelledby="step-title-6"><button type="button" class="fc-select" aria-controls="view-6-0" aria-pressed="false"><span class="fc-index">01</span><span><b>Monthly plan</b><small>Compare planned allocations with the amounts already set aside.</small></span><span aria-hidden="true">→</span></button>
 <button type="button" class="fc-select" aria-controls="view-6-1" aria-pressed="false"><span class="fc-index">02</span><span><b>Long-term scenarios</b><small>Explore three after-tax projections for ASK and Depot.</small></span><span aria-hidden="true">→</span></button>
 </div>
+<div class="fc-roles"><p data-view="1">I can change the starting balances, monthly contribution and time horizon. Each projection includes an annual fee and simplified tax assumptions for the Aktiesparekonto (ASK) and regular investment account (Depot).</p></div>
+     </div>
 <div class="fc-stage" aria-live="polite"><figure id="view-6-0" class="demo-screen">
-      <a title="Open full-size screenshot" href="../images/fincopilot/plan.webp"><img alt="Allocation plan showing an editable budget, recorded progress and suggested purchases" decoding="async" loading="lazy" src="../images/fincopilot/plan.webp" width="860" height="1578"/></a>
+      <a title="Open full-size screenshot" href="../images/fincopilot/plan.webp"><img alt="Allocation plan showing an editable budget, recorded progress and suggested purchases" decoding="async" loading="lazy" src="../images/fincopilot/plan.webp" width="860" height="1670"/></a>
       <figcaption>
        A calculated plan, with priorities and progress side by side.
       </figcaption>
      </figure>
 <figure id="view-6-1" class="demo-screen">
-         <a title="Open full-size screenshot" href="../images/fincopilot/scenarios.webp"><img alt="Plan Scenarios view with adjustable ASK and Depot balances, a 30-year horizon and three after-tax projections" decoding="async" loading="lazy" src="../images/fincopilot/scenarios.webp" width="860" height="2784"/></a>
+         <a title="Open full-size screenshot" href="../images/fincopilot/scenarios.webp"><img alt="Plan Scenarios view with adjustable ASK and Depot balances, a 30-year horizon and three after-tax projections" decoding="async" loading="lazy" src="../images/fincopilot/scenarios.webp" width="860" height="2808"/></a>
          <figcaption>The same starting balances under three annual return assumptions.</figcaption>
         </figure>
 </div>
-<div class="fc-roles"><p data-view="1">I can change the starting balances, monthly contribution and time horizon. Each projection includes an annual fee and simplified tax assumptions for the Aktiesparekonto (ASK) and regular investment account (Depot).</p></div>
 </section>
     <section id="step-7" aria-labelledby="step-title-7" class="demo-step fc-tour">
+     <div class="fc-story">
       <div class="fc-intro">
        <p class="eyebrow">A month with FinCopilot / 07</p>
        <h2 id="step-title-7">What could change the plan?</h2>
@@ -438,30 +449,7 @@
 
 <button type="button" aria-pressed="false" aria-controls="fc-shot-3" class="fc-select"><span class="fc-index">03</span><span><b>Advisor conversation</b><small>See how the CFO, CRO and CIO approach the same decision.</small></span><span aria-hidden="true">→</span></button>
       </div>
-      <div class="fc-stage" aria-live="polite"><figure id="fc-shot-0" class="demo-screen">
-      <a href="../images/fincopilot/briefing.webp" title="Open full-size screenshot"><img alt="Key messages linking a Danish mortgage reset and higher fares to the demo household’s savings progress, cash buffer and scheduled investment" decoding="async" loading="lazy" src="../images/fincopilot/briefing.webp" width="860" height="1748"/></a>
-      <figcaption>A scripted briefing shows which costs to check before allocating the next surplus.</figcaption>
-     </figure>
-<div id="fc-shot-1">
-<div class="news-switch" role="group" aria-label="News coverage" hidden>
-<button type="button" aria-controls="world-view" aria-pressed="true">World news</button>
-<button type="button" aria-controls="denmark-view" aria-pressed="false">Denmark</button>
-</div>
-<figure id="world-view" class="demo-screen">
-          <a href="../images/fincopilot/news-glance.webp" title="Open full-size screenshot"><img alt="News at a glance tab with illustrative world headlines on copper, housing and AI infrastructure" decoding="async" loading="lazy" src="../images/fincopilot/news-glance.webp" width="860" height="1522"/></a>
-          <figcaption>World and economic headlines in the News tab.</figcaption>
-         </figure>
-<figure id="denmark-view" class="demo-screen">
-          <a href="../images/fincopilot/denmark.webp" title="Open full-size screenshot"><img alt="Denmark at a Glance tab with illustrative mortgage and January transit fare headlines" decoding="async" loading="lazy" src="../images/fincopilot/denmark.webp" width="860" height="1338"/></a>
-          <figcaption>Local headlines in the Denmark tab.</figcaption>
-         </figure>
-</div>
-<figure id="fc-shot-3" class="demo-screen">
-          <a href="../images/fincopilot/advisor-chat.webp" title="Open full-size screenshot"><img alt="Full phone view of FinCopilot chat with CFO, CRO and CIO replies, New chat, the advisor selector and the composer" decoding="async" loading="lazy" src="../images/fincopilot/advisor-chat.webp" width="860" height="2208"/></a>
-          <figcaption>The full scripted chat in the phone app. <a href="../images/fincopilot/advisor-chat.webp">Open the full-size screenshot</a>.</figcaption>
-         </figure>
-</div>
-            <div class="fc-roles">
+      <div class="fc-roles">
        <div data-view="0">
         <p>FinCopilot calculates the plan before the AI sees it. If the briefing suggests setting money aside for December’s insurance bill, I can check whether the forecast already includes it.</p>
         <details class="demo-extra fc-inside" open>
@@ -552,16 +540,39 @@
          </svg>
       </div>
       </div>
+     </div>
+     <div class="fc-stage" aria-live="polite"><figure id="fc-shot-0" class="demo-screen">
+      <a href="../images/fincopilot/briefing.webp" title="Open full-size screenshot"><img alt="Key messages linking a Danish mortgage reset and higher fares to the demo household’s savings progress, cash buffer and scheduled investment" decoding="async" loading="lazy" src="../images/fincopilot/briefing.webp" width="860" height="1772"/></a>
+      <figcaption>A scripted briefing shows which costs to check before allocating the next surplus.</figcaption>
+     </figure>
+<div id="fc-shot-1">
+<div class="news-switch" role="group" aria-label="News coverage" hidden>
+<button type="button" aria-controls="world-view" aria-pressed="true">World news</button>
+<button type="button" aria-controls="denmark-view" aria-pressed="false">Denmark</button>
+</div>
+<figure id="world-view" class="demo-screen">
+          <a href="../images/fincopilot/news-glance.webp" title="Open full-size screenshot"><img alt="News at a glance tab with illustrative world headlines on copper, housing and AI infrastructure" decoding="async" loading="lazy" src="../images/fincopilot/news-glance.webp" width="860" height="1546"/></a>
+          <figcaption>World and economic headlines in the News tab.</figcaption>
+         </figure>
+<figure id="denmark-view" class="demo-screen">
+          <a href="../images/fincopilot/denmark.webp" title="Open full-size screenshot"><img alt="Denmark at a Glance tab with illustrative mortgage and January transit fare headlines" decoding="async" loading="lazy" src="../images/fincopilot/denmark.webp" width="860" height="1362"/></a>
+          <figcaption>Local headlines in the Denmark tab.</figcaption>
+         </figure>
+</div>
+<figure id="fc-shot-3" class="demo-screen">
+          <a href="../images/fincopilot/advisor-chat.webp" title="Open full-size screenshot"><img alt="Full phone view of FinCopilot chat with CFO, CRO and CIO replies, New chat, the advisor selector and the composer" decoding="async" loading="lazy" src="../images/fincopilot/advisor-chat.webp" width="860" height="2208"/></a>
+          <figcaption>The full scripted chat in the phone app. <a href="../images/fincopilot/advisor-chat.webp">Open the full-size screenshot</a>.</figcaption>
+         </figure>
+</div>
      </section>
     
-    <section class="case-section">
-     <div class="body-copy">
+    <section class="case-section fincopilot-closing">
       <h2>Still building</h2>
       <p>FinCopilot remains an independent personal project, shaped by financial questions I encounter and engineering ideas I want to explore.</p>
-      <p>One question I keep coming back to is what happens when an investment falls unexpectedly. Could FinCopilot compare the move with similar funds, look for relevant news and show me where the evidence runs out?</p>
-      <p>That’s what I’d like to explore next.</p>
+      <p>FinCopilot is still evolving, just as my skills are. Each new challenge gives me a reason to learn something, apply it and improve what I have already built.</p>
+      <p>One question I’d like to explore next is what happens when an investment falls unexpectedly. Could FinCopilot compare the move with similar funds, look for relevant news and show me where the evidence runs out?</p>
+      <p>I’ll continue to share selected parts of that journey here, including what I build, the decisions behind it and what I learn along the way.</p>
       <p>Interested in the project? <a href="mailto:abdul.kousa@gmail.com">Get in touch.</a></p>
-     </div>
     </section>
    </article>
    <div class="container case-next">
@@ -640,7 +651,6 @@
     buttons.forEach((button,i) => button.addEventListener('click', () => select(i)));
     select(0);
     tour.querySelector('.fc-controls').hidden = false;
-    tour.classList.add('ready');
     });
   })();
  </script>
