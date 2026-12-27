@@ -36,7 +36,6 @@
 .demo-conversation-content { display: grid; gap: 20px; }
 
 .fc-flow { display: block; width: 100%; max-width: 420px; height: auto; margin-inline: auto; }
-.fc-flow-background { fill: var(--accent-soft); }
 .fc-flow-card { fill: #fff; stroke: #b6cbed; }
 .fc-flow-label { fill: #163767; font-size: 17px; font-weight: 750; }
 .fc-flow-detail { fill: #455f80; font-size: 14px; }

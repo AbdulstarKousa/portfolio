@@ -51,7 +51,6 @@
    }
 
    .demo-article .fc-flow {display:block;width:100%;height:auto;max-width:420px;margin:1.25rem auto;font:15px Raleway,Arial,sans-serif}
-   .fc-flow .fc-flow-background {fill:#eff6f2}
    .fc-flow .fc-flow-card {fill:white;stroke:#bfd7cb}
    .fc-flow .fc-flow-label {fill:#153e31;font-size:16px;font-weight:700}
    .fc-flow .fc-flow-detail {fill:#39594e;font-size:14px}
@@ -106,11 +105,6 @@
 }
 </style>
  <style>
-.news-switch{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
-.news-switch button{flex:1;background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:.88rem;border:0;border-radius:7px;min-height:40px;cursor:pointer}
-.news-switch button[aria-pressed=true]{background:#e1eee6;color:#14563e}
-.news-switch button:focus-visible{outline:2px solid #21684b}
-</style><style>
 #step-7 .fc-inside {margin-top:12px;padding-top:12px}
 #step-7 .fc-inside figure {margin:1rem auto;max-width:420px}
 #step-7 .fc-inside summary {padding:6px 0}
@@ -256,7 +250,7 @@
       </p>
      </div>
      <div class="fc-stage"><figure class="demo-screen">
-      <a title="Open full-size screenshot" href="../images/fincopilot/overview.webp"><img alt="Overview with the portfolio card collapsed and monthly surplus bars in green above target and red below target" decoding="async" fetchpriority="high" src="../images/fincopilot/overview.webp" width="860" height="1972"/></a>
+      <a title="Open full-size screenshot" href="../images/fincopilot/overview.webp"><img alt="Overview with monthly surplus bars colored by whether they met the savings target, and two measures of monthly savings pace" decoding="async" fetchpriority="high" src="../images/fincopilot/overview.webp" width="860" height="1972"/></a>
       <figcaption>
        The headline figures and the monthly savings target in one view.
       </figcaption>
@@ -323,24 +317,24 @@
       </p>
      </div>
 <div class="fc-controls" hidden role="group" aria-labelledby="step-title-4"><button type="button" class="fc-select" aria-controls="view-4-0" aria-pressed="false"><span class="fc-index">01</span><span><b>Portfolio</b><small>See how the holdings compare with their target weights.</small></span><span aria-hidden="true">→</span></button>
-<button type="button" class="fc-select" aria-controls="view-4-1" aria-pressed="false"><span class="fc-index">02</span><span><b>Market</b><small>Check equities, bond yields, currencies and volatility.</small></span><span aria-hidden="true">→</span></button>
+<button type="button" class="fc-select" aria-controls="view-4-1" aria-pressed="false"><span class="fc-index">02</span><span><b>Market</b><small>Check market indicators and compare ETF trends.</small></span><span aria-hidden="true">→</span></button>
 <button type="button" class="fc-select" aria-controls="view-4-2" aria-pressed="false"><span class="fc-index">03</span><span><b>Performance</b><small>Compare returns with benchmarks over the same holding periods.</small></span><span aria-hidden="true">→</span></button>
 </div>
-<div class="fc-roles"><p data-view="2">I compare the same amounts invested on the same dates, then look at how Core and Tactical contributed to the result.</p></div>
+<div class="fc-roles"><p data-view="2">I compare the same amounts invested on the same dates so the benchmarks reflect when I put money to work.</p></div>
      </div>
 <div class="fc-stage" aria-live="polite"><figure id="view-4-0" class="demo-screen">
-      <a title="Open full-size screenshot" href="../images/fincopilot/invest.webp"><img alt="Invest Portfolio view with a three-month value chart mostly above the entry line, a positive daily move, and core and tactical weights" decoding="async" loading="lazy" src="../images/fincopilot/invest.webp" width="860" height="2726"/></a>
+      <a title="Open full-size screenshot" href="../images/fincopilot/invest.webp"><img alt="Invest Portfolio view showing a three-month value chart, core and tactical weights, and progress toward the home goal" decoding="async" loading="lazy" src="../images/fincopilot/invest.webp" width="860" height="2884"/></a>
       <figcaption>
-       Three months of portfolio value, with the latest day’s move and the target weights.
+       Three months of portfolio value, target weights and progress toward the home goal.
       </figcaption>
      </figure>
 <figure id="view-4-1" class="demo-screen">
-          <a title="Open full-size screenshot" href="../images/fincopilot/market.webp"><img alt="Market snapshot showing equity, volatility, yield, currency, gold and oil indicators" decoding="async" loading="lazy" src="../images/fincopilot/market.webp" width="860" height="796"/></a>
-          <figcaption>Market conditions at a glance.</figcaption>
+          <a title="Open full-size screenshot" href="../images/fincopilot/market.webp"><img alt="Market snapshot with six indicators and a Market trends table showing three-month and one-year ETF returns" decoding="async" loading="lazy" src="../images/fincopilot/market.webp" width="860" height="1758"/></a>
+          <figcaption>Market indicators and ranked ETF returns over three months and one year.</figcaption>
          </figure>
 <figure id="view-4-2" class="demo-screen">
-          <a title="Open full-size screenshot" href="../images/fincopilot/performance.webp"><img alt="Performance view comparing the portfolio with market benchmarks and showing Core and Tactical returns" decoding="async" loading="lazy" src="../images/fincopilot/performance.webp" width="860" height="2062"/></a>
-          <figcaption>Portfolio results against benchmarks and by strategy.</figcaption>
+          <a title="Open full-size screenshot" href="../images/fincopilot/performance.webp"><img alt="Performance view comparing portfolio returns with the plan, world equities, the S&amp;P 500 and gold" decoding="async" loading="lazy" src="../images/fincopilot/performance.webp" width="860" height="1380"/></a>
+          <figcaption>Portfolio results against benchmarks over the same holding periods.</figcaption>
          </figure>
 </div>
 
@@ -360,7 +354,7 @@
 <div class="fc-roles"></div>
      </div>
 <div class="fc-stage" aria-live="polite"><figure id="view-5-0" class="demo-screen">
-         <a title="Open full-size screenshot" href="../images/fincopilot/signal.webp"><img alt="Invest Signal view showing the selected ticker’s drawdown checks and a No entry signal status" decoding="async" loading="lazy" src="../images/fincopilot/signal.webp" width="860" height="1298"/></a>
+         <a title="Open full-size screenshot" href="../images/fincopilot/signal.webp"><img alt="Invest Signal view showing IWDA.AS drawdown checks, a No entry signal status and the ticker’s price trend" decoding="async" loading="lazy" src="../images/fincopilot/signal.webp" width="860" height="1876"/></a>
          <figcaption>
           The drawdown is smaller than the required drop, so the view shows “No entry signal.”
          </figcaption>
@@ -370,7 +364,6 @@
           <defs>
            <marker id="signal-flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path class="fc-flow-tip" d="M0 0L6 3L0 6Z"/></marker>
           </defs>
-          <rect class="fc-flow-background" width="420" height="372" rx="16"/>
           <g text-anchor="middle">
            <rect class="fc-flow-card" x="24" y="16" width="372" height="64" rx="11"/>
            <text class="fc-flow-label" x="210" y="43">Compare volatility</text>
@@ -445,9 +438,7 @@
       </div>
       <div class="fc-controls" hidden role="group" aria-label="Choose a screen to preview">
 <button type="button" aria-pressed="true" aria-controls="fc-shot-0" class="fc-select"><span class="fc-index">01</span><span><b>Daily briefing</b><small>Which costs could affect the next salary cycle?</small></span><span aria-hidden="true">→</span></button>
-<button type="button" aria-pressed="false" aria-controls="fc-shot-1" class="fc-select"><span class="fc-index">02</span><span><b>World news &amp; Denmark</b><small>Explore global headlines and local changes that could affect the budget.</small></span><span aria-hidden="true">→</span></button>
-
-<button type="button" aria-pressed="false" aria-controls="fc-shot-3" class="fc-select"><span class="fc-index">03</span><span><b>Advisor conversation</b><small>See how the CFO, CRO and CIO approach the same decision.</small></span><span aria-hidden="true">→</span></button>
+<button type="button" aria-pressed="false" aria-controls="fc-shot-3" class="fc-select"><span class="fc-index">02</span><span><b>Advisor conversation</b><small>See how the CFO, CRO and CIO approach the same decision.</small></span><span aria-hidden="true">→</span></button>
       </div>
       <div class="fc-roles">
        <div data-view="0">
@@ -461,7 +452,6 @@
          <defs>
           <marker id="briefing-flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path class="fc-flow-tip" d="M0 0L6 3L0 6Z"/></marker>
          </defs>
-         <rect class="fc-flow-background" width="420" height="395" rx="16"/>
          <g text-anchor="middle">
           <rect class="fc-flow-card" x="72" y="16" width="276" height="64" rx="11"/>
           <text class="fc-flow-label" x="210" y="43">Saved news</text>
@@ -507,17 +497,12 @@
         </details>
        </div>
        <div data-view="1">
-        <p>I can switch between world news and Danish headlines and follow each story back to its source. For this household, the question is when the new fares take effect.</p>
-        <p>Profiles can share public news and market data. Each household keeps its own financial records, settings and reports.</p>
-       </div>
-       <div data-view="2">
        <p>I ask the CFO when the higher payments start, the CRO how much strain they put on the buffer and the CIO whether I should adjust the next purchase. I can switch advisors without starting the conversation again.</p>
        <svg class="fc-flow" xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img" aria-labelledby="advisor-flow-title">
           <title id="advisor-flow-title">The CFO, CRO and CIO share one conversation and the same financial context.</title>
           <defs>
            <marker id="advisor-flow-arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path class="fc-flow-tip" d="M0 0L6 3L0 6Z"/></marker>
           </defs>
-          <rect class="fc-flow-background" width="420" height="204" rx="16"/>
           <g text-anchor="middle">
            <g class="fc-flow-active">
             <rect class="fc-flow-card" x="72" y="16" width="276" height="64" rx="11"/>
@@ -545,20 +530,6 @@
       <a href="../images/fincopilot/briefing.webp" title="Open full-size screenshot"><img alt="Key messages linking a Danish mortgage reset and higher fares to the demo household’s savings progress, cash buffer and scheduled investment" decoding="async" loading="lazy" src="../images/fincopilot/briefing.webp" width="860" height="1772"/></a>
       <figcaption>A scripted briefing shows which costs to check before allocating the next surplus.</figcaption>
      </figure>
-<div id="fc-shot-1">
-<div class="news-switch" role="group" aria-label="News coverage" hidden>
-<button type="button" aria-controls="world-view" aria-pressed="true">World news</button>
-<button type="button" aria-controls="denmark-view" aria-pressed="false">Denmark</button>
-</div>
-<figure id="world-view" class="demo-screen">
-          <a href="../images/fincopilot/news-glance.webp" title="Open full-size screenshot"><img alt="News at a glance tab with illustrative world headlines on copper, housing and AI infrastructure" decoding="async" loading="lazy" src="../images/fincopilot/news-glance.webp" width="860" height="1546"/></a>
-          <figcaption>World and economic headlines in the News tab.</figcaption>
-         </figure>
-<figure id="denmark-view" class="demo-screen">
-          <a href="../images/fincopilot/denmark.webp" title="Open full-size screenshot"><img alt="Denmark at a Glance tab with illustrative mortgage and January transit fare headlines" decoding="async" loading="lazy" src="../images/fincopilot/denmark.webp" width="860" height="1362"/></a>
-          <figcaption>Local headlines in the Denmark tab.</figcaption>
-         </figure>
-</div>
 <figure id="fc-shot-3" class="demo-screen">
           <a href="../images/fincopilot/advisor-chat.webp" title="Open full-size screenshot"><img alt="Full phone view of FinCopilot chat with CFO, CRO and CIO replies, New chat, the advisor selector and the composer" decoding="async" loading="lazy" src="../images/fincopilot/advisor-chat.webp" width="860" height="2208"/></a>
           <figcaption>The full scripted chat in the phone app. <a href="../images/fincopilot/advisor-chat.webp">Open the full-size screenshot</a>.</figcaption>
@@ -631,18 +602,6 @@
     document.querySelectorAll('.fc-tour').forEach(tour => {
     const buttons = [...tour.querySelectorAll('.fc-select')];
     const screens = buttons.map(button => document.getElementById(button.getAttribute('aria-controls')));
-    const news = tour.querySelector('.news-switch');
-    if (news) {
-      function showNews(active) {
-        news.querySelectorAll('button').forEach(button => {
-          button.setAttribute('aria-pressed',String(button === active));
-          document.getElementById(button.getAttribute('aria-controls')).hidden = button !== active;
-        });
-      }
-      news.querySelectorAll('button').forEach(button => button.addEventListener('click',()=>showNews(button)));
-      showNews(news.querySelector('button'));
-      news.hidden = false;
-    }
     function select(index) {
       tour.querySelectorAll('[data-view]').forEach(note => note.hidden = Number(note.dataset.view) !== index);
       buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
